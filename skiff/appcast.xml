@@ -3,6 +3,19 @@
     <channel>
         <title>Skiff</title>
         <item>
+            <title>0.5.114</title>
+            <pubDate>Wed, 09 Dec 2026 19:53:23 -0600</pubDate>
+            <sparkle:version>2026111990</sparkle:version>
+            <sparkle:shortVersionString>0.5.114</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jrlarsen-lgtm/Standingwave/releases/download/skiff-0.5.114/Skiff-2026111990.zip" length="92025796" type="application/octet-stream" sparkle:edSignature="RSVviKeQhFbnpI+K1JzO+p8eXxTvlDaJYhYfzaxgXO5nEeJ8aTl7JBitGjIqHfPr++RPgCm4OR8FbES5hq+FCw==" />
+            <sparkle:deltas>
+                <enclosure url="https://github.com/jrlarsen-lgtm/Standingwave/releases/download/skiff-0.5.114/Skiff2026111990-2026111989.delta" sparkle:deltaFrom="2026111989" length="335238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="80wGBJoolU+OIJ5rOYSeBfxPP1QG9kMRZOVFfjOnHpqv1dWjyermwEwhvFTIBnu4EnGU4xmCyhLMrcqtElmgBQ==" />
+                <enclosure url="https://github.com/jrlarsen-lgtm/Standingwave/releases/download/skiff-0.5.114/Skiff2026111990-2026111983.delta" sparkle:deltaFrom="2026111983" length="493006" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="755ae+bWDJbB4Xr8MRyAZdcurEyMuaAjWdkYE+IjviisZCGND1uQ+6q+UuqdKccZM8e10fVDUuH4DR33bYR0AA==" />
+            </sparkle:deltas>
+        </item>
+    <item>
             <title>0.5.113</title>
             <pubDate>Sun, 06 Dec 2026 22:04:14 -0600</pubDate>
             <sparkle:version>2026111989</sparkle:version>
