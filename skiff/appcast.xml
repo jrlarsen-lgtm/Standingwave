@@ -3,6 +3,15 @@
     <channel>
         <title>Skiff</title>
         <item>
+            <title>0.5.130</title>
+            <pubDate>Sat, 26 Dec 2026 13:00:16 -0600</pubDate>
+            <sparkle:version>2026112006</sparkle:version>
+            <sparkle:shortVersionString>0.5.130</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jrlarsen-lgtm/Standingwave/releases/download/skiff-0.5.130/Skiff-2026112006.zip" length="92184224" type="application/octet-stream" sparkle:edSignature="3atyvDVfWc1Q/T9QGcDByZhFM5J4UB3Kpx1OADCIc1e3WbI7QOlPPB4a33ONaYZ/4q8BVRkYB9f8U067qmVHCw==" />
+        </item>
+    <item>
             <title>0.5.129</title>
             <pubDate>Fri, 25 Dec 2026 18:30:21 -0600</pubDate>
             <sparkle:version>2026112005</sparkle:version>
